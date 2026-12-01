@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <!-- llamar directo por la SIM (sin pasar por el marcador) -->
+  <uses-permission android:name="android.permission.CALL_PHONE" />
+  <!-- saber cuándo empieza y cuándo se cuelga la llamada -->
+  <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+  <!-- CALL_PHONE implica telefonía obligatoria: la dejamos opcional para no filtrar tablets en Play -->
+  <uses-feature android:name="android.hardware.telephony" android:required="false" />
+</manifest>

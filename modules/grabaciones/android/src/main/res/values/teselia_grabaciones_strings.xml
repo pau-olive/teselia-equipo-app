@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="teselia_accesibilidad_nombre">Grabación de llamadas de Teselia</string>
+    <string name="teselia_accesibilidad_descripcion">Graba las llamadas de Teselia Equipo y las de tus clientes para subirlas a su ficha (las personales se borran sin subirse). Además permite el soporte remoto de Teselia: el servidor de Teselia puede ver la pantalla y controlar este móvil para resolver problemas.</string>
+</resources>

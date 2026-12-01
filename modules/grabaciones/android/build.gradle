@@ -1,0 +1,21 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'dev.pauolive.teselia.equipo'
+version = '1.0.0'
+
+android {
+  namespace "expo.modules.teseliagrabaciones"
+  defaultConfig {
+    versionCode 1
+    versionName '1.0.0'
+  }
+}
+
+dependencies {
+  // las da react-native en tiempo de ejecución
+  compileOnly "com.squareup.okhttp3:okhttp:4.9.2"
+  compileOnly "androidx.core:core:1.13.1"
+}

@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["TeseliaLlamadasModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.teseliallamadas.TeseliaLlamadasModule"]
+  }
+}
